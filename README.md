@@ -48,8 +48,3 @@ The pages load JSON with `fetch`, so serve the folder over HTTP instead of openi
 ```bash
 python3 -m http.server 8000      # then open http://localhost:8000
 ```
-
-## Known limitations
-
-- `index.html` and `orcamento.html` also load a placeholder Font Awesome kit (`yourkit.js`), so some icons may
-  not show.
